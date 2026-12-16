@@ -1,13 +1,27 @@
 {
-  "generated_at": "2026-12-16T12:59:17.289550+00:00",
+  "generated_at": "2026-12-16T15:46:18.781006+00:00",
   "owned_count": 0,
   "competitor_count": 20,
-  "industry_count": 178,
+  "industry_count": 180,
   "keywords_loaded": {
     "IN": 118,
     "US": 1791
   },
   "articles": [
+    {
+      "id": "a62673bfc764",
+      "title": "Max Mara Pre-Fall 2027",
+      "link": "https://www.vogue.com/fashion-shows/pre-fall-2027/max-mara",
+      "summary": "",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: Max Mara Pre-Fall 2027...",
+      "score": 0,
+      "published": "2026-12-16T15:42:13+00:00",
+      "discovered_via": "feed"
+    },
     {
       "id": "a4004364a30a",
       "title": "TWP Pre-Fall 2027",
@@ -19,7 +33,7 @@
       "aza_category": "Fashion & Style",
       "angle": "Fashion Intelligence: TWP Pre-Fall 2027...",
       "score": 0,
-      "published": "2026-12-16T12:54:46+00:00",
+      "published": "2026-12-16T15:42:13+00:00",
       "discovered_via": "feed"
     },
     {
@@ -33,7 +47,189 @@
       "aza_category": "Fashion & Style",
       "angle": "Fashion Intelligence: Rachel Comey Pre-Fall 2027...",
       "score": 0,
-      "published": "2026-12-16T12:54:46+00:00",
+      "published": "2026-12-16T15:42:13+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "cbc1ca238f41",
+      "title": "Zendaya Surprises With a Trio of Understated Looks to Promote Dune: Part Three",
+      "link": "https://www.harpersbazaar.com/celebrity/latest/a74720433/zendaya-fresh-off-the-runway-looks-dune-part-three-press-tour-photos/",
+      "summary": "She and Law Roach took a break from the big red-carpet drama",
+      "source": "Harper's Bazaar",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: Zendaya Surprises With a Trio of Understated Looks to Promote Dune: Pa...",
+      "score": 0,
+      "published": "2026-12-16T15:33:27+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "4d0f220013d6",
+      "title": "India launches telecom manufacturing zone in Gwalior to boost exports and trade",
+      "link": "https://www.indiatoday.in/india/video/indias-telecom-manufacturing-zone-launched-in-gwalior-to-boost-exports-ytvd-3062758-2026-12-16?utm_source=rss",
+      "summary": "India launches telecom manufacturing zone in Gwalior to boost exports and trade",
+      "source": "India Today Fashion",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Designer Spotlight",
+      "angle": "Designer Spotlight: What This Collection Means for Indian Fashion",
+      "score": 1,
+      "published": "2026-12-16T15:30:04+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "252a51e23ee9",
+      "title": "Rihanna Goes Holiday Shopping in a Phoebe Philo Fur Coat and a Pair of Comfy Sweatpants",
+      "link": "https://www.harpersbazaar.com/celebrity/latest/a74720453/rihanna-pajama-dressing-phoebe-philo-fur-coat-flannel-sweatpants-nyc-street-style-photos/",
+      "summary": "The queen of high-low dressing",
+      "source": "Harper's Bazaar",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Occasion Dressing",
+      "angle": "Festive Dressing: How to Own This Occasion",
+      "score": 1,
+      "published": "2026-12-16T15:27:13+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "c22501ee95cf",
+      "title": "Madhya Pradesh nurse murder: CCTV shows suspect entering home, escaping via terrace",
+      "link": "https://www.indiatoday.in/india/story/shivpuri-nurse-murder-cctv-shows-suspect-entering-fleeing-home-3062712-2026-12-16?utm_source=rss",
+      "summary": "Madhya Pradesh nurse murder: CCTV shows suspect entering home, escaping via terrace",
+      "source": "India Today Fashion",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Designer Spotlight",
+      "angle": "Fashion Intelligence: Madhya Pradesh nurse murder: CCTV shows suspect entering home, escapin...",
+      "score": 1,
+      "published": "2026-12-16T15:14:27+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "258e31db3aa9",
+      "title": "It Girls Are Wearing This Dress Micro-Trend With Heels and Fur-Trimmed Coats to Look Elegant This Winter",
+      "link": "https://www.whowhatwear.com/fashion/dresses/embroidered-fringe-dress-trend",
+      "summary": "Elegant and opulent.",
+      "source": "Who What Wear",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Trend Alert",
+      "angle": "Get the Look: How to Style This Celebrity Trend the AZA Way",
+      "score": 3,
+      "published": "2026-12-16T15:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "068e6d3095bb",
+      "title": "The Royals Come Together for King Charles III’s Pre-Christmas Lunch",
+      "link": "https://www.harpersbazaar.com/celebrity/latest/a74720429/royal-family-king-charles-christmas-lunch-guests-prince-william-kate-middleton-photos/",
+      "summary": "From Prince William and Kate to Princesses Beatrice and Eugenie",
+      "source": "Harper's Bazaar",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: The Royals Come Together for King Charles III’s Pre-Christmas Lunch...",
+      "score": 0,
+      "published": "2026-12-16T14:58:59+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "df991c7e0f39",
+      "title": "IAF airlifts indigenous Zorawar light tank from Chandigarh to Leh in C-17 aircraft",
+      "link": "https://www.indiatoday.in/india/story/iaf-airlifts-indigenous-zorawar-light-tank-chandigarh-leh-c-17-aircraft-vijay-diwas-3062722-2026-12-16?utm_source=rss",
+      "summary": "IAF airlifts indigenous Zorawar light tank from Chandigarh to Leh in C-17 aircraft",
+      "source": "India Today Fashion",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Art & Craft",
+      "angle": "The Craft Story: Celebrating the Hands Behind the Fabric",
+      "score": 1,
+      "published": "2026-12-16T14:51:32+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "9cd046eafdbf",
+      "title": "Cosmovisión Andina by Rachele Daminelli",
+      "link": "https://www.vogue.com/article/cosmovision-andina-by-rachele-daminelli",
+      "summary": "Rachele Daminelli travels through Andean communities to meet the women keeping weaving traditions alive, documenting the deep-rooted connection to the land that their craft carries.",
+      "source": "Vogue US",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Art & Craft",
+      "angle": "Fashion Intelligence: Cosmovisión Andina by Rachele Daminelli...",
+      "score": 1,
+      "published": "2026-12-16T14:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "32062d4aec3a",
+      "title": "Louis Vuitton’s Keith Haring Collection Puts Art in Rotation",
+      "link": "https://www.fashiongonerogue.com/story/louis-vuitton-keith-haring/",
+      "summary": "Nicolas Ghesquière explores Keith Haring’s New York through Louis Vuitton bags, personalized denim, and colorful knitwear. Source",
+      "source": "Fashion Gone Rogue",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Designer Spotlight",
+      "angle": "Designer Spotlight: What This Collection Means for Indian Fashion",
+      "score": 2,
+      "published": "2026-12-16T13:56:52+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "38c1a682e143",
+      "title": "Shani Darden Wants You to Stop Getting All Your Skin-Care Advice From TikTok",
+      "link": "https://fashionista.com/2026/12/shani-darden-facialist-skin-care-tips-interview",
+      "summary": "For \"Fashionista Face It,\" the celeb esthetician shared which at-home beauty devices are \"terrible for your skin,\" the one part of your beauty routine you \"don't need to spend a ton of money on\" and more.",
+      "source": "Fashionista",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Fashion & Style",
+      "angle": "Fashion Intelligence: Shani Darden Wants You to Stop Getting All Your Skin-Care Advice From ...",
+      "score": 2,
+      "published": "2026-12-16T13:30:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "3d8f347aa77c",
+      "title": "What Fashion's Creative Director Switch-Ups Mean for Luxury Resale (Best of 2026)",
+      "link": "https://fashionista.com/2026/12/creative-director-changes-resale-impact-strategy-2",
+      "summary": "Experts explain how new design hires impact the secondhand market, from announcement to runway debut to market.",
+      "source": "Fashionista",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Designer Spotlight",
+      "angle": "Fashion Intelligence: What Fashion's Creative Director Switch-Ups Mean for Luxury Resale (Be...",
+      "score": 3,
+      "published": "2026-12-16T13:15:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "9692b4370b9e",
+      "title": "POV Beauty's CEO on Entering Sephora While Closing Its $15 Million Series A Round",
+      "link": "https://fashionista.com/2026/12/ani-hadjinian-pov-beauty-ceo-interview",
+      "summary": "Watch Ani Hadjinian discuss teaming up with influencer Mikayla Nogueira and launching the skin prep-centric beauty brand on The Fashionista Network.",
+      "source": "Fashionista",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Designer Spotlight",
+      "angle": "Fashion Intelligence: POV Beauty's CEO on Entering Sephora While Closing Its $15 Million Ser...",
+      "score": 4,
+      "published": "2026-12-16T13:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
+      "id": "bb44f3e598a9",
+      "title": "La bola negra Is the Type of Movie Miguel Bernardeau Has Been Waiting to Make All His Life",
+      "link": "https://www.harpersbazaar.com/culture/film-tv/a74693980/miguel-bernardeau-la-bola-negra-film-interview-2026/",
+      "summary": "The 30-year-old star talks poetry, dream directors, and battling political apathy with Harper’s Bazaar",
+      "source": "Harper's Bazaar",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Celebrity Style",
+      "angle": "Fashion Intelligence: La bola negra Is the Type of Movie Miguel Bernardeau Has Been Waiting ...",
+      "score": 0,
+      "published": "2026-12-16T13:00:00+00:00",
       "discovered_via": "feed"
     },
     {
@@ -317,20 +513,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "2a7f3f6307f8",
-      "title": "Your Jeans Look So Much Chicer When Paired With These 4 Winter Trends",
-      "link": "https://www.whowhatwear.com/fashion/trends/winter-trends-to-wear-with-jeans",
-      "summary": "Prepare for compliments.",
-      "source": "Who What Wear",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Trend Alert",
-      "angle": "Your AZA Style Guide to This Season's Biggest Trend",
-      "score": 1,
-      "published": "2026-12-16T09:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "a11d6677059b",
       "title": "And Now, All the Chicest Ways to Wear White Jeans This Winter",
       "link": "https://www.whowhatwear.com/fashion/outfit-ideas/how-to-wear-white-jeans-winter-2026",
@@ -345,8 +527,22 @@
       "discovered_via": "feed"
     },
     {
+      "id": "2a7f3f6307f8",
+      "title": "Your Jeans Look So Much Chicer When Paired With These 4 Winter Trends",
+      "link": "https://www.whowhatwear.com/fashion/trends/winter-trends-to-wear-with-jeans",
+      "summary": "Prepare for compliments.",
+      "source": "Who What Wear",
+      "tier": "industry",
+      "is_competitor": false,
+      "aza_category": "Trend Alert",
+      "angle": "Your AZA Style Guide to This Season's Biggest Trend",
+      "score": 1,
+      "published": "2026-12-16T09:00:00+00:00",
+      "discovered_via": "feed"
+    },
+    {
       "id": "e9f13fde921c",
-      "title": "Scandi Style is Elite—Here's What It Girls Are Wearing Now Instead of Boring Winter Jackets",
+      "title": "Scandi Style Is Elite—Here's What It Girls Are Wearing Now Instead of Boring Winter Jackets",
       "link": "https://www.whowhatwear.com/fashion/trends/button-up-jackets-2026",
       "summary": "Button up.",
       "source": "Who What Wear",
@@ -905,20 +1101,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "b4614f650a4e",
-      "title": "Rihanna Elevates a Pair of Humble Sweatpants (With Help From Phoebe Philo)",
-      "link": "https://www.vogue.com/article/rihanna-elevates-sweatpants-2026-12-15",
-      "summary": "When it comes to bundled-up holiday dressing—or cozy clothes in general—follow Rihanna’s lead and zhuzh up your sweatpants with some high-octane styling.",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Occasion Dressing",
-      "angle": "Fashion Intelligence: Rihanna Elevates a Pair of Humble Sweatpants (With Help From Phoebe Ph...",
-      "score": 1,
-      "published": "2026-12-15T16:25:25+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "3f516a9f988f",
       "title": "Pile On",
       "link": "https://www.harpersbazaar.com/fashion/photography/a74401354/pile-on/",
@@ -930,20 +1112,6 @@
       "angle": "Fashion Intelligence: Pile On...",
       "score": 0,
       "published": "2026-12-15T16:08:01+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "b1e77f35a19b",
-      "title": "These Vogue-Approved Totes Are the Best Work Bags for Women",
-      "link": "https://www.vogue.com/article/best-work-bags-for-women",
-      "summary": "Shop Vogue’s guide to the best work bags for women, from classic canvas carryalls to sleek leather totes, from L.L. Bean, Coach, The Row, Khaite, and more.",
-      "source": "Vogue US",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Trend Alert",
-      "angle": "Fashion Intelligence: These Vogue-Approved Totes Are the Best Work Bags for Women...",
-      "score": 0,
-      "published": "2026-12-15T16:07:17+00:00",
       "discovered_via": "feed"
     },
     {
@@ -1465,20 +1633,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "3c96a892c312",
-      "title": "Spell’s Calypso Collection Goes Beyond the Beach",
-      "link": "https://www.fashiongonerogue.com/story/spell-calypso-collection/",
-      "summary": "Spell’s Calypso collection mixes nostalgic florals and easy layers for a holiday wardrobe that earns its suitcase space. Source",
-      "source": "Fashion Gone Rogue",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Designer Spotlight",
-      "angle": "Designer Spotlight: What This Collection Means for Indian Fashion",
-      "score": 1,
-      "published": "2026-12-15T03:21:27+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "9ca8b583d757",
       "title": "Dress Code: Drift",
       "link": "https://www.fashionbeans.com/article/drift/",
@@ -1549,20 +1703,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "e3eabc6e61a9",
-      "title": "Lubica Belanova Wears Party-Ready Makeup for ELLE Bulgaria",
-      "link": "https://www.fashiongonerogue.com/editorial/lubica-belanova-elle-bulgaria/",
-      "summary": "Lubica Belanova’s ELLE Bulgaria beauty editorial puts a playful spin on evening glamour with shimmer and shine. Source",
-      "source": "Fashion Gone Rogue",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Trend Alert",
-      "angle": "Fashion Intelligence: Lubica Belanova Wears Party-Ready Makeup for ELLE Bulgaria...",
-      "score": 2,
-      "published": "2026-12-14T23:49:18+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "41eb543dd18a",
       "title": "Spotted at Taylor's Bday: The It Sweater of Winter 2026/27 and Exactly What to Wear With It",
       "link": "https://www.whowhatwear.com/fashion/celebrity-style/u-neck-sweater-trend-gigi-hadid",
@@ -1588,20 +1728,6 @@
       "angle": "Fashion Intelligence: Kiwame Tokyo Iwao Ginkai Review: The Watch I Almost Left Japan Without...",
       "score": 1,
       "published": "2026-12-14T23:17:52+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "19177498441c",
-      "title": "I Founded a Cult-Favorite Jewelry Brand—Here Are the Everyday Diamond Staples I Rely On for Effortless Style",
-      "link": "https://www.whowhatwear.com/fashion/shopping/ring-concierge",
-      "summary": "From signet rings to tennis bracelets.",
-      "source": "Who What Wear",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: I Founded a Cult-Favorite Jewelry Brand—Here Are the Everyday Diamond ...",
-      "score": 2,
-      "published": "2026-12-14T21:49:31+00:00",
       "discovered_via": "feed"
     },
     {
@@ -2011,62 +2137,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "edb50db4b041",
-      "title": "Gifts Under $100 That Look More Expensive Than They Are",
-      "link": "https://www.harpersbazaar.com/fashion/trends/g4452/gifts-under-100/",
-      "summary": "From cashmere beanies to luxurious hand creams, these gifts will surprise and delight",
-      "source": "Harper's Bazaar",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: Gifts Under $100 That Look More Expensive Than They Are...",
-      "score": 0,
-      "published": "2026-12-11T21:15:44+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "8c219e6031ee",
-      "title": "Why You Might Want to Think Twice About Under-Eye Filler",
-      "link": "https://www.harpersbazaar.com/beauty/skin-care/a74632073/under-eye-filler-risk-explained/",
-      "summary": "The popular injectable treatment has long been the solution for hollowness, but it comes at a cost. Experts break down alternative tired-eye fixes.",
-      "source": "Harper's Bazaar",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: Why You Might Want to Think Twice About Under-Eye Filler...",
-      "score": 0,
-      "published": "2026-12-11T21:13:52+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "a82768138c0a",
-      "title": "Pippa Middleton Makes a Rare Appearance With Her Husband and Son",
-      "link": "https://www.harpersbazaar.com/celebrity/latest/a74680032/pippa-middleton-husband-son-arthur-appearance-together-at-christmas-carol-service-2026-photos/",
-      "summary": "",
-      "source": "Harper's Bazaar",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: Pippa Middleton Makes a Rare Appearance With Her Husband and Son...",
-      "score": 0,
-      "published": "2026-12-11T20:50:03+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "937a4cfc1bc6",
-      "title": "Everything We’re Eyeing From Nordstrom’s Winter Sale",
-      "link": "https://www.harpersbazaar.com/fashion/trends/a74667086/nordstrom-winter-sale-december-2026/",
-      "summary": "From wardrobe upgrades to holiday gifts",
-      "source": "Harper's Bazaar",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Occasion Dressing",
-      "angle": "Fashion Intelligence: Everything We’re Eyeing From Nordstrom’s Winter Sale...",
-      "score": 0,
-      "published": "2026-12-11T20:32:37+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "cb5b1f888c75",
       "title": "Why Beauty Brands Are Cutting SKUs Instead of Launching More (Best of 2026)",
       "link": "https://fashionista.com/2026/12/beauty-brands-sku-reduction-retail-strategy-2",
@@ -2459,48 +2529,6 @@
       "discovered_via": "feed"
     },
     {
-      "id": "035a447e2e99",
-      "title": "Must Read: Zendaya Covers Vogue, How Fashion Is Tapping Into Doomsday Prep",
-      "link": "https://fashionista.com/2026/12/zendaya-vogue-winter-2027-cover",
-      "summary": "Plus, swimwear brand Summersalt closes.",
-      "source": "Fashionista",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: Must Read: Zendaya Covers Vogue, How Fashion Is Tapping Into Doomsday ...",
-      "score": 3,
-      "published": "2026-12-03T17:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "d8a04b0a50e7",
-      "title": "What Fashion People Are Gifting This Year",
-      "link": "https://fashionista.com/2026/12/shop-fashion-expers-gift-guide-2026",
-      "summary": "Tanya Taylor, Julia Berolzheimer, Caroline Maguire and more share their holiday picks.",
-      "source": "Fashionista",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Occasion Dressing",
-      "angle": "Fashion Intelligence: What Fashion People Are Gifting This Year...",
-      "score": 1,
-      "published": "2026-12-03T13:30:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
-      "id": "c958a9508e12",
-      "title": "L.A. Hot Spot Two of a Kind Is Taking a More Natural Approach to Brow Services",
-      "link": "https://fashionista.com/2026/12/jordan-feise-two-of-a-kind-brows-interview",
-      "summary": "Founder Jordan Feise shares the philosophy behind the popular brow studio, from its approach to shaping and styling to the treatments and products her team swears by.",
-      "source": "Fashionista",
-      "tier": "industry",
-      "is_competitor": false,
-      "aza_category": "Fashion & Style",
-      "angle": "Fashion Intelligence: L.A. Hot Spot Two of a Kind Is Taking a More Natural Approach to Brow ...",
-      "score": 1,
-      "published": "2026-12-03T13:00:00+00:00",
-      "discovered_via": "feed"
-    },
-    {
       "id": "64223a7a5267",
       "title": "Anandhi's Charming Magenta Saree with a Gold Border and Gold Buttas",
       "link": "https://southindiafashion.com/2026/12/anandhis-charming-magenta-saree-with-a-gold-border-and-gold-buttas.html",
@@ -2783,52 +2811,52 @@
   ],
   "trends": [
     {
-      "term": "james coles",
+      "term": "ஹர்திக் பாண்டியா",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "निशांत कुमार",
+      "term": "monsoon",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "प्रशांत वीर",
+      "term": "debt-to-gdp ratio",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "गुंतवणूक",
+      "term": "सास ससुर की",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "జ్యోతిక",
+      "term": "al-fayha vs al-nassr",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "ಚಿನ್ನ",
+      "term": "finn allen",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "राज्य सभा",
+      "term": "ജ്യോതിഷം",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "apple ios 27.3",
+      "term": "psg vs mamelodi sundowns",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "छात्रवृत्ति",
+      "term": "ஆளூர் ஷா நவாஸ்",
       "summary": "",
       "aza_category": "Fashion & Style"
     },
     {
-      "term": "రోహిత్ శర్మ",
+      "term": "హర్మన్ప్రీత్ కౌర్",
       "summary": "",
       "aza_category": "Fashion & Style"
     }
